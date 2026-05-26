@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Waves — Turn nearby intent into real-world connection</title>
+  <meta name="description" content="Waves is a proximity-based social discovery app that rewards real-world follow-through. Wave, intro, meetup — and earn a Social Score that reflects who you really are." />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ─── NAV ─── -->
+  <header class="nav" id="nav">
+    <div class="nav__inner">
+      <a class="nav__logo" href="#">
+        <svg width="28" height="28" viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <circle cx="14" cy="14" r="14" fill="url(#logo-grad)"/>
+          <path d="M7 14 Q10.5 9 14 14 Q17.5 19 21 14" stroke="white" stroke-width="2.2" stroke-linecap="round" fill="none"/>
+          <defs>
+            <linearGradient id="logo-grad" x1="0" y1="0" x2="28" y2="28" gradientUnits="userSpaceOnUse">
+              <stop offset="0%" stop-color="#06b6d4"/>
+              <stop offset="100%" stop-color="#6366f1"/>
+            </linearGradient>
+          </defs>
+        </svg>
+        Waves
+      </a>
+      <nav class="nav__links">
+        <a href="#how-it-works">How It Works</a>
+        <a href="#score">Social Score</a>
+        <a href="#testimonials">Stories</a>
+        <a href="#" class="btn btn--small">Download</a>
+      </nav>
+      <button class="nav__burger" id="burger" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ─── MOBILE MENU ─── -->
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="#how-it-works">How It Works</a>
+    <a href="#score">Social Score</a>
+    <a href="#testimonials">Stories</a>
+    <a href="#" class="btn btn--outline">Download App</a>
+  </div>
+
+  <main>
+
+    <!-- ─── HERO ─── -->
+    <section class="hero" id="hero">
+      <div class="hero__bg-orbs" aria-hidden="true">
+        <div class="orb orb--1"></div>
+        <div class="orb orb--2"></div>
+        <div class="orb orb--3"></div>
+      </div>
+      <div class="container hero__content">
+        <div class="badge reveal">Proximity Social · iOS</div>
+        <h1 class="hero__headline reveal">
+          Stop swiping.<br>
+          Start <span class="gradient-text">connecting</span>.
+        </h1>
+        <p class="hero__tagline reveal">
+          Turn nearby intent into real-world connection.
+        </p>
+        <p class="hero__sub reveal">
+          Waves rewards you for follow-through — not just browsing. Every wave, intro, and meetup builds a Social Score that reflects the person you actually are.
+        </p>
+        <div class="hero__actions reveal">
+          <a href="#" class="btn btn--primary">
+            <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M10 1.5C5.3 1.5 1.5 5.3 1.5 10S5.3 18.5 10 18.5 18.5 14.7 18.5 10 14.7 1.5 10 1.5zm-.75 10.56L6.69 9.5l1.06-1.06 1.5 1.5 3-3 1.06 1.06-4.06 4.06z" fill="white"/></svg>
+            Download on the App Store
+          </a>
+          <a href="#how-it-works" class="btn btn--ghost">See how it works ↓</a>
+        </div>
+        <div class="hero__social-proof reveal">
+          <div class="avatars">
+            <img src="https://i.pravatar.cc/40?img=1" alt="User" width="36" height="36" loading="lazy"/>
+            <img src="https://i.pravatar.cc/40?img=2" alt="User" width="36" height="36" loading="lazy"/>
+            <img src="https://i.pravatar.cc/40?img=3" alt="User" width="36" height="36" loading="lazy"/>
+            <img src="https://i.pravatar.cc/40?img=4" alt="User" width="36" height="36" loading="lazy"/>
+          </div>
+          <span>Join <strong>12,000+</strong> young professionals in 40+ cities</span>
+        </div>
+      </div>
+      <div class="hero__phone reveal" aria-hidden="true">
+        <div class="phone-mockup">
+          <div class="phone-screen">
+            <div class="phone-ui">
+              <div class="phone-header">
+                <span class="phone-score-label">Your Social Score</span>
+                <span class="phone-score-value">847</span>
+              </div>
+              <div class="phone-feed">
+                <div class="phone-card phone-card--active">
+                  <div class="phone-avatar"></div>
+                  <div class="phone-info">
+                    <div class="phone-name">Alex M.</div>
+                    <div class="phone-dist">📍 0.2 mi away</div>
+                  </div>
+                  <button class="phone-wave-btn">Wave</button>
+                </div>
+                <div class="phone-card">
+                  <div class="phone-avatar phone-avatar--2"></div>
+                  <div class="phone-info">
+                    <div class="phone-name">Jordan K.</div>
+                    <div class="phone-dist">📍 0.4 mi away</div>
+                  </div>
+                  <button class="phone-wave-btn">Wave</button>
+                </div>
+                <div class="phone-card phone-card--intro">
+                  <div class="phone-chip">✨ Intro sent · +18 pts</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ─── HOW IT WORKS ─── -->
+    <section class="how" id="how-it-works">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="badge">Three steps</div>
+          <h2>From nearby to in-person,<br>in three deliberate moves.</h2>
+          <p>No endless scrolling. Each action has a purpose — and earns you points for actually following through.</p>
+        </div>
+        <div class="steps">
+
+          <div class="step reveal">
+            <div class="step__number">01</div>
+            <div class="step__icon">
+              <svg width="36" height="36" viewBox="0 0 36 36" fill="none"><circle cx="18" cy="18" r="18" fill="url(#s1)"/><path d="M11 18 Q14.5 13 18 18 Q21.5 23 25 18" stroke="white" stroke-width="2.2" stroke-linecap="round" fill="none"/><defs><linearGradient id="s1" x1="0" y1="0" x2="36" y2="36" gradientUnits="userSpaceOnUse"><stop offset="0%" stop-color="#06b6d4"/><stop offset="100%" stop-color="#6366f1"/></linearGradient></defs></svg>
+            </div>
+            <div class="step__pts">+8 pts</div>
+            <h3>Wave</h3>
+            <p>See someone nearby who catches your attention. Send a Wave — a lightweight, low-pressure signal that says "I noticed you."</p>
+            <div class="step__detail">Proximity-aware · No ghosting penalty</div>
+          </div>
+
+          <div class="step__connector reveal" aria-hidden="true">
+            <svg width="60" height="20" viewBox="0 0 60 20" fill="none"><path d="M0 10 Q30 0 60 10" stroke="url(#con)" stroke-width="2" stroke-dasharray="4 3"/><defs><linearGradient id="con" x1="0" y1="0" x2="60" y2="0"><stop offset="0%" stop-color="#06b6d4"/><stop offset="100%" stop-color="#6366f1"/></linearGradient></defs></svg>
+          </div>
+
+          <div class="step reveal">
+            <div class="step__number">02</div>
+            <div class="step__icon">
+              <svg width="36" height="36" viewBox="0 0 36 36" fill="none"><circle cx="18" cy="18" r="18" fill="url(#s2)"/><path d="M11 20h14M11 16h10" stroke="white" stroke-width="2" stroke-linecap="round"/><defs><linearGradient id="s2" x1="0" y1="0" x2="36" y2="36" gradientUnits="userSpaceOnUse"><stop offset="0%" stop-color="#6366f1"/><stop offset="100%" stop-color="#818cf8"/></linearGradient></defs></svg>
+            </div>
+            <div class="step__pts">+18 pts</div>
+            <h3>Send an Intro</h3>
+            <p>Waves suggests contextual openers based on your shared interests and proximity. Personalize it and send — start a real conversation.</p>
+            <div class="step__detail">AI-suggested openers · Context-aware</div>
+          </div>
+
+          <div class="step__connector step__connector--right reveal" aria-hidden="true">
+            <svg width="60" height="20" viewBox="0 0 60 20" fill="none"><path d="M0 10 Q30 20 60 10" stroke="url(#con2)" stroke-width="2" stroke-dasharray="4 3"/><defs><linearGradient id="con2" x1="0" y1="0" x2="60" y2="0"><stop offset="0%" stop-color="#6366f1"/><stop offset="100%" stop-color="#06b6d4"/></linearGradient></defs></svg>
+          </div>
+
+          <div class="step reveal">
+            <div class="step__number">03</div>
+            <div class="step__icon">
+              <svg width="36" height="36" viewBox="0 0 36 36" fill="none"><circle cx="18" cy="18" r="18" fill="url(#s3)"/><path d="M12 18l4 4 8-8" stroke="white" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><defs><linearGradient id="s3" x1="0" y1="0" x2="36" y2="36" gradientUnits="userSpaceOnUse"><stop offset="0%" stop-color="#06b6d4"/><stop offset="100%" stop-color="#6366f1"/></linearGradient></defs></svg>
+            </div>
+            <div class="step__pts">+35 pts</div>
+            <h3>Confirm the Meetup</h3>
+            <p>Agree on a time and place. When you both confirm the meetup happened, you each earn the biggest score reward. Real-world connection, closed.</p>
+            <div class="step__detail">Mutual confirmation · Max score reward</div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ─── SOCIAL SCORE ─── -->
+    <section class="score" id="score">
+      <div class="container">
+        <div class="score__grid">
+          <div class="score__visual reveal">
+            <div class="score-ring">
+              <svg class="score-ring__svg" width="220" height="220" viewBox="0 0 220 220">
+                <circle cx="110" cy="110" r="90" fill="none" stroke="rgba(255,255,255,0.08)" stroke-width="16"/>
+                <circle class="score-ring__arc" cx="110" cy="110" r="90" fill="none" stroke="url(#ring-grad)" stroke-width="16" stroke-linecap="round" stroke-dasharray="565.5" stroke-dashoffset="113" transform="rotate(-90 110 110)"/>
+                <defs>
+                  <linearGradient id="ring-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+                    <stop offset="0%" stop-color="#06b6d4"/>
+                    <stop offset="100%" stop-color="#6366f1"/>
+                  </linearGradient>
+                </defs>
+              </svg>
+              <div class="score-ring__inner">
+                <div class="score-ring__value" id="scoreCounter">0</div>
+                <div class="score-ring__label">Social Score</div>
+              </div>
+            </div>
+            <div class="score__breakdown reveal">
+              <div class="score__item">
+                <div class="score__item-dot score__item-dot--cyan"></div>
+                <div>
+                  <div class="score__item-action">Waves sent</div>
+                  <div class="score__item-pts">+8 pts each</div>
+                </div>
+              </div>
+              <div class="score__item">
+                <div class="score__item-dot score__item-dot--indigo"></div>
+                <div>
+                  <div class="score__item-action">Contextual intros</div>
+                  <div class="score__item-pts">+18 pts each</div>
+                </div>
+              </div>
+              <div class="score__item">
+                <div class="score__item-dot score__item-dot--gradient"></div>
+                <div>
+                  <div class="score__item-action">Confirmed meetups</div>
+                  <div class="score__item-pts">+35 pts each</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="score__copy">
+            <div class="badge reveal">Social Score</div>
+            <h2 class="reveal">Engagement that means something.</h2>
+            <p class="reveal">Most apps reward passive attention — a like, a swipe, a view. Waves is different. Your Social Score only grows when you take real action toward real connection.</p>
+            <ul class="score__list reveal">
+              <li>
+                <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><circle cx="10" cy="10" r="10" fill="rgba(6,182,212,0.15)"/><path d="M6 10l3 3 5-5" stroke="#06b6d4" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                <span><strong>Commitment signals</strong> — not passive engagement. Every point requires a deliberate act.</span>
+              </li>
+              <li>
+                <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><circle cx="10" cy="10" r="10" fill="rgba(99,102,241,0.15)"/><path d="M6 10l3 3 5-5" stroke="#6366f1" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                <span><strong>Mutual confirmation</strong> — meetups are validated by both parties, making score data trustworthy.</span>
+              </li>
+              <li>
+                <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><circle cx="10" cy="10" r="10" fill="rgba(6,182,212,0.15)"/><path d="M6 10l3 3 5-5" stroke="#06b6d4" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                <span><strong>Real-world ROI</strong> — Waves measures success in actual in-person meetings, not screen time.</span>
+              </li>
+            </ul>
+            <a href="#" class="btn btn--primary reveal">Start Building Your Score</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ─── TESTIMONIALS ─── -->
+    <section class="testimonials" id="testimonials">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="badge">Real stories</div>
+          <h2>People are actually meeting up.</h2>
+          <p>Across coffee shops, coworking spaces, and city parks — Waves turns proximity into possibility.</p>
+        </div>
+        <div class="testimonials__grid">
+
+          <div class="testimonial reveal">
+            <div class="testimonial__stars">★★★★★</div>
+            <blockquote>"I waved at someone at my favorite coffee shop, we exchanged an intro about our shared interest in design, and grabbed lunch the next day. My Social Score hit 600 in the first week."</blockquote>
+            <div class="testimonial__author">
+              <img src="https://i.pravatar.cc/48?img=5" alt="Priya S." width="40" height="40" loading="lazy"/>
+              <div>
+                <div class="testimonial__name">Priya S.</div>
+                <div class="testimonial__role">Product Designer · San Francisco</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="testimonial testimonial--featured reveal">
+            <div class="testimonial__badge">Top User</div>
+            <div class="testimonial__stars">★★★★★</div>
+            <blockquote>"Every other app has trained me to swipe and forget. Waves made me actually nervous — in the best way — to hit confirm on a meetup. That accountability is what was missing."</blockquote>
+            <div class="testimonial__author">
+              <img src="https://i.pravatar.cc/48?img=12" alt="Marcus T." width="40" height="40" loading="lazy"/>
+              <div>
+                <div class="testimonial__name">Marcus T.</div>
+                <div class="testimonial__role">Startup Founder · New York</div>
+              </div>
+            </div>
+            <div class="testimonial__score">Score: <strong>1,240</strong></div>
+          </div>
+
+          <div class="testimonial reveal">
+            <div class="testimonial__stars">★★★★★</div>
+            <blockquote>"The contextual intros are genuinely clever. It suggested an opener about a local running event we'd both attended — way less awkward than any opener I'd have thought of."</blockquote>
+            <div class="testimonial__author">
+              <img src="https://i.pravatar.cc/48?img=9" alt="Leila O." width="40" height="40" loading="lazy"/>
+              <div>
+                <div class="testimonial__name">Leila O.</div>
+                <div class="testimonial__role">Marketing Lead · Chicago</div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+        <div class="stats reveal">
+          <div class="stat">
+            <div class="stat__value" data-target="12000">0</div>
+            <div class="stat__label">Active Users</div>
+          </div>
+          <div class="stat">
+            <div class="stat__value" data-target="40">0</div>
+            <div class="stat__label">Cities</div>
+          </div>
+          <div class="stat">
+            <div class="stat__value" data-target="87">0</div>
+            <div class="stat__label">% Lead to Meetup</div>
+          </div>
+          <div class="stat">
+            <div class="stat__value" data-target="4.8">0</div>
+            <div class="stat__label">App Store Rating</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ─── CTA BANNER ─── -->
+    <section class="cta-banner reveal">
+      <div class="cta-banner__orb" aria-hidden="true"></div>
+      <div class="container cta-banner__inner">
+        <h2>Your next real connection is 0.2 miles away.</h2>
+        <p>Join thousands of people who chose follow-through over finger-scrolling.</p>
+        <a href="#" class="btn btn--primary btn--large">
+          <svg width="22" height="22" viewBox="0 0 22 22" fill="none" aria-hidden="true"><path d="M11 2C6.03 2 2 6.03 2 11s4.03 9 9 9 9-4.03 9-9-4.03-9-9-9zm-.75 11.56L7.69 11l1.06-1.06 1.5 1.5 3-3 1.06 1.06-4.06 4.06z" fill="white"/></svg>
+          Download Waves — Free on iOS
+        </a>
+        <p class="cta-banner__sub">Available on iPhone · No Android yet · Coming soon to more cities</p>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ─── FOOTER ─── -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <a class="nav__logo" href="#">
+          <svg width="24" height="24" viewBox="0 0 28 28" fill="none"><circle cx="14" cy="14" r="14" fill="url(#foot-grad)"/><path d="M7 14 Q10.5 9 14 14 Q17.5 19 21 14" stroke="white" stroke-width="2.2" stroke-linecap="round" fill="none"/><defs><linearGradient id="foot-grad" x1="0" y1="0" x2="28" y2="28" gradientUnits="userSpaceOnUse"><stop offset="0%" stop-color="#06b6d4"/><stop offset="100%" stop-color="#6366f1"/></linearGradient></defs></svg>
+          Waves
+        </a>
+        <p>Turn nearby intent into<br>real-world connection.</p>
+      </div>
+      <div class="footer__links">
+        <div class="footer__col">
+          <h4>Product</h4>
+          <a href="#">How It Works</a>
+          <a href="#">Social Score</a>
+          <a href="#">Download</a>
+        </div>
+        <div class="footer__col">
+          <h4>Company</h4>
+          <a href="#">About</a>
+          <a href="#">Blog</a>
+          <a href="#">Careers</a>
+        </div>
+        <div class="footer__col">
+          <h4>Legal</h4>
+          <a href="#">Privacy</a>
+          <a href="#">Terms</a>
+          <a href="#">Contact</a>
+        </div>
+      </div>
+      <div class="footer__signup">
+        <h4>Stay in the loop</h4>
+        <p>Get early access updates and city launch news.</p>
+        <form class="signup-form" id="signupForm">
+          <input type="email" placeholder="you@example.com" autocomplete="email" required />
+          <button type="submit" class="btn btn--primary">Notify me</button>
+        </form>
+        <div class="signup-success" id="signupSuccess">
+          <svg width="18" height="18" viewBox="0 0 18 18" fill="none"><circle cx="9" cy="9" r="9" fill="#06b6d4"/><path d="M5 9l3 3 5-5" stroke="white" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          You're on the list!
+        </div>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <div class="container">
+        <span>© 2026 Waves. All rights reserved.</span>
+        <span>Made with ♥ for in-person humans.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
